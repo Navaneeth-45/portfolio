@@ -313,3 +313,63 @@ h2 {
     font-size: 2.2rem;
   }
 }
+
+/* Skills Section */
+
+.skills-grid {
+  display: grid;
+  gap: 25px;
+}
+
+.skill-card {
+  background: #1e2b45;
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 4px solid #38bdf8;
+}
+
+.skill-card h3 {
+  color: #38bdf8;
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.skill-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  background: rgba(56, 189, 248, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+
+  padding: 10px 16px;
+  border-radius: 30px;
+
+  color: white;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.skill-pill:hover {
+  background: #38bdf8;
+  color: #020c2b;
+  transform: translateY(-3px);
+}
+
+.skill-icon {
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}

@@ -2,7 +2,7 @@ export default function Navbar() {
     return (
       <nav className="navbar">
         <div className="nav-container">
-          <h1 className="logo">Home</h1>
+          <h1 className="logo">Portfolio</h1>
   
           <div className="nav-links">
             <a href="#about">About</a>

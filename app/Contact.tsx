@@ -3,40 +3,40 @@ export default function Contact() {
       <section id="contact">
         <h2>Contact</h2>
   
-        <div className="card">
-          <h3>Navaneeth Kumar</h3>
+        <div className="contact-grid">
   
-          <p>
-            <strong>Location:</strong> Tampa, FL (Open to Relocation)
-          </p>
+          <div className="contact-item">
+            <h3>📍 Location</h3>
+            <p>Tampa, FL (Open to Relocation)</p>
+          </div>
   
-          <p>
-            <strong>Phone:</strong>{" "}
+          <div className="contact-item">
+            <h3>📞 Phone</h3>
             <a href="tel:+18135343962">
               (813) 534-3962
             </a>
-          </p>
+          </div>
   
-          <p>
-            <strong>Email:</strong>{" "}
-            <a href="navaneethrajarapu45@gmail.com">
+          <div className="contact-item">
+            <h3>✉️ Email</h3>
+            <a href="mailto:navaneethrajarapu45@gmail.com">
               navaneethrajarapu45@gmail.com
             </a>
-          </p>
+          </div>
   
-          <p>
-            <strong>LinkedIn:</strong>{" "}
+          <div className="contact-item">
+            <h3>💼 LinkedIn</h3>
             <a
               href="https://www.linkedin.com/in/navaneeth-kumar-a172a1214/"
               target="_blank"
               rel="noopener noreferrer"
             >
-              linkedin.com/in/navaneeth-kumar-a172a1214
+              View Profile
             </a>
-          </p>
+          </div>
   
-          <p>
-            <strong>GitHub:</strong>{" "}
+          <div className="contact-item">
+            <h3>💻 GitHub</h3>
             <a
               href="https://github.com/Navaneeth-45"
               target="_blank"
@@ -44,7 +44,8 @@ export default function Contact() {
             >
               github.com/Navaneeth-45
             </a>
-          </p>
+          </div>
+  
         </div>
       </section>
     );
