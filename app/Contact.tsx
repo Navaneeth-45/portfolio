@@ -19,7 +19,7 @@ export default function Contact() {
   
           <p>
             <strong>Email:</strong>{" "}
-            <a href="mailto:navaneethrajarapu45@gmail.com">
+            <a href="navaneethrajarapu45@gmail.com">
               navaneethrajarapu45@gmail.com
             </a>
           </p>
