@@ -19,7 +19,7 @@ export default function Hero() {
   
           <div className="hero-buttons">
           <a
-  //href="/Navaneeth_Resume FS.pdf"
+  href="/Navaneeth_Resume FS.pdf"
   download
   className="btn"
 >
